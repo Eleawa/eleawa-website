@@ -3,34 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmed Eleawa</title>
+    <title>Ahmed Eleawa | Software Engineer / ML Engineer</title>
+    <meta name="description" content="Ahmed Eleawa — Software Engineer / ML Engineer focused on AI R&D, low-level systems, and backend engineering.">
+    <meta name="author" content="Ahmed Eleawa">
+    <link rel="canonical" href="https://eleawa.github.io/eleawa-website/">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Ahmed Eleawa | Software Engineer / ML Engineer">
+    <meta property="og:description" content="AI R&D, low-level systems, and backend engineering projects by Ahmed Eleawa.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://eleawa.github.io/eleawa-website/">
+    <meta property="og:image" content="https://eleawa.github.io/eleawa-website/icon.png">
+    <meta property="og:image:alt" content="Ahmed Eleawa portfolio">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ahmed Eleawa | Software Engineer / ML Engineer">
+    <meta name="twitter:description" content="AI R&D, low-level systems, and backend engineering projects by Ahmed Eleawa.">
+    <meta name="twitter:image" content="https://eleawa.github.io/eleawa-website/icon.png">
+    <meta name="theme-color" content="#0f0f0f">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/x-icon" href="icon.png">
-    <!-- icons -->
-    <script src="https://kit.fontawesome.com/139efe10dc.js" crossorigin="anonymous"></script>
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="apple-touch-icon" href="icon.png">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ahmed Eleawa",
+        "url": "https://eleawa.github.io/eleawa-website/",
+        "jobTitle": "Software Engineer / ML Engineer",
+        "sameAs": [
+            "https://github.com/Eleawa/",
+            "https://www.linkedin.com/in/ahmed-eleawa/"
+        ],
+        "knowsAbout": ["Python", "PyTorch", "Machine Learning", "Backend Engineering", "Rust", "CUDA"]
+    }
+    </script>
+    <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
 <body>
-    <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="bg" aria-hidden="true">
+        <canvas id="particles"></canvas>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+        <div class="noise"></div>
+    </div>
+    <header class="site-header">
+    <nav aria-label="Primary">
+        <a class="logo" href="#home">AE<span>_</span></a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-links">
+            <span class="bar" aria-hidden="true"></span>
+            <span class="bar" aria-hidden="true"></span>
+            <span class="bar" aria-hidden="true"></span>
+            <span class="sr-only">Menu</span>
+        </button>
+        <ul id="primary-links" class="nav-links">
+            <li><a class="nav-link" href="#home">Home</a></li>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#skills">Skills</a></li>
+            <li><a class="nav-link" href="#projects">Projects</a></li>
+            <li><a class="nav-link" href="#volunteering">Volunteering</a></li>
+            <li><a class="nav-link" href="#services">Services</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
-        <ul>
-            <li id="github"><a class="fa fa-github" href="https://github.com/Eleawa/" aria-label="Github"></a></li>
-            <li id="linkedin"><a class="fa fa-linkedin"  href="https://www.linkedin.com/in/ahmed-eleawa/" aria-label="linkedin"></a></li>
-            <li id="email"><a class="fa fa-envelope" href="mailto:eleawap@gmail.com" aria-label="Email"></a></li>
+        <ul class="social-links">
+            <li id="github"><a class="icon-btn" href="https://github.com/Eleawa/" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span class="sr-only">GitHub</span></a></li>
+            <li id="linkedin"><a class="icon-btn" href="https://www.linkedin.com/in/ahmed-eleawa/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg><span class="sr-only">LinkedIn</span></a></li>
+            <li id="email"><a class="icon-btn" href="mailto:eleawap@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span class="sr-only">Email</span></a></li>
         </ul>
     </nav>
-    <section id="home" class="hero">
-        <h1 id="typing"></h1>
-        <h2>I'm Ahmed Eleawa</h2>
-        <p>Software Engineer / Data Scientist</p>
+    </header>
+    <main id="main">
+    <section id="home" class="hero" aria-labelledby="home-heading">
+        <div class="ghost ghost-hero" aria-hidden="true" data-speed="0.22">ELEAWA</div>
+        <div class="hero-term">
+            <div class="hero-term-head" aria-hidden="true"><span class="hero-term-dots"><i></i><i></i><i></i></span><span>visitor@eleawa:~</span></div>
+            <div class="hero-term-body">
+                <p class="typing" id="typing">Hello, World!</p>
+                <p class="hero-prompt" id="boot-prompt-1" aria-hidden="true"><span class="p-sym">$</span> <span id="boot-cmd-1"></span><span class="p-caret">▊</span></p>
+                <h1 id="home-heading" class="boot-line">I'm <span class="grad">Ahmed Eleawa</span></h1>
+                <p class="hero-prompt" id="boot-prompt-2" aria-hidden="true"><span class="p-sym">$</span> <span id="boot-cmd-2"></span><span class="p-caret">▊</span></p>
+                <p class="subtitle boot-line">Software Engineer / ML Engineer — I build intelligent systems, fast backends, and low-level weird stuff.</p>
+                <div class="hero-cta boot-line">
+                    <a class="btn btn-primary" href="#projects">View Projects <span aria-hidden="true">→</span></a>
+                    <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+        <a class="scroll-hint" href="#about" aria-label="Scroll to about">↓</a>
     </section>
-    <section id="about" class="about">
-        <h2>About Me</h2>
-        <div class="about-block">
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+            <span>PYTHON ◆ PYTORCH ◆ REACT ◆ NEXT.JS ◆ TAILWIND CSS ◆ POSTGRESQL ◆ RUST ◆ CUDA ◆ FASTAPI ◆ TENSORFLOW ◆ SCIKIT-LEARN ◆ NGINX ◆&nbsp;</span>
+            <span>PYTHON ◆ PYTORCH ◆ REACT ◆ NEXT.JS ◆ TAILWIND CSS ◆ POSTGRESQL ◆ RUST ◆ CUDA ◆ FASTAPI ◆ TENSORFLOW ◆ SCIKIT-LEARN ◆ NGINX ◆&nbsp;</span>
+        </div>
+    </div>
+    <section id="about" class="about reveal" aria-labelledby="about-heading">
+        <span class="ghost" aria-hidden="true" data-speed="0.12">ABOUT</span>
+        <p class="section-tag">// 01. about</p>
+        <h2 id="about-heading">What I <span class="grad">work on</span></h2>
+        <div class="about-grid">
+        <div class="about-block spotlight">
+            <div class="card-top"><svg class="card-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><path d="M7 7.5 10 10.5M7 16.5 10 13.5M14 12h3"/></svg><span>01</span></div>
             <h3>AI R&D</h3>
             <p>
                 I focus on artificial intelligence research and development, particularly deep learning and model behavior.
@@ -38,7 +115,8 @@
                 can generalize and adapt.
             </p>
         </div>
-        <div class="about-block">
+        <div class="about-block spotlight">
+            <div class="card-top"><svg class="card-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg><span>02</span></div>
             <h3>Low-Level & Systems</h3>
             <p>
                 I’m interested in low-level programming, performance, and how software interacts with hardware.
@@ -46,43 +124,56 @@
                 and GPU computation.
             </p>
         </div>
-        <div class="about-block">
+        <div class="about-block spotlight">
+            <div class="card-top"><svg class="card-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.01M6 17.5h.01"/></svg><span>03</span></div>
             <h3>Software Engineering</h3>
             <p>
                 I build backend systems and applications with a focus on clean architecture, scalability, and efficiency.
                 I enjoy designing structured, maintainable systems and connecting high-level logic with practical implementations.
             </p>
         </div>
-    </section>
-    <section id="skills" class="skills">
-        <h2>Skills</h2>
-        <div class="skills-list">
-            <a class="skill" href="https://www.python.org/" target="_blank">Python</a>
-            <a class="skill" href="https://www.sqlite.org/index.html" target="_blank">SQL</a>
-            <a class="skill" href="https://en.cppreference.com/w/c" target="_blank">C</a>
-            <a class="skill" href="https://en.cppreference.com/w/cpp" target="_blank">C++</a>
-            <a class="skill" href="https://www.rust-lang.org/" target="_blank">Rust</a>
-            <a class="skill" href="https://developer.nvidia.com/cuda-zone" target="_blank">CUDA</a>
-            <a class="skill" href="https://numpy.org/" target="_blank">Numpy</a>
-            <a class="skill" href="https://pandas.pydata.org/" target="_blank">Pandas</a>
-            <a class="skill" href="https://scikit-learn.org/" target="_blank">Scikit-learn</a>
-            <a class="skill" href="https://pytorch.org/" target="_blank">Pytorch</a>
-            <a class="skill" href="https://www.tensorflow.org/" target="_blank">TensorFlow</a>
-            <a class="skill" href="https://www.langchain.com/" target="_blank">LangChain</a>
-            <a class="skill" href="https://matplotlib.org/" target="_blank">Matplotlib</a>
-            <a class="skill" href="https://seaborn.pydata.org/" target="_blank">Seaborn</a>
-            <a class="skill" href="https://redis.io/" target="_blank">Redis</a>
-            <a class="skill" href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">HTML/CSS</a>
-            <a class="skill" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">JavaScript</a>
-            <a class="skill" href="https://fastapi.tiangolo.com/" target="_blank">FastAPI</a>
-            <a class="skill" href="https://flask.palletsprojects.com/" target="_blank">Flask</a>
-            <a class="skill" href="https://www.djangoproject.com/" target="_blank">Django</a>
         </div>
     </section>
-    <section id="projects" class="projects">
-      <h2>Projects</h2>
+    <section id="skills" class="skills reveal" aria-labelledby="skills-heading">
+        <span class="ghost" aria-hidden="true" data-speed="0.12">STACK</span>
+        <p class="section-tag">// 02. arsenal</p>
+        <h2 id="skills-heading">Skills</h2>
+        <div class="skills-list">
+            <a class="skill" href="https://www.python.org/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg" alt="" loading="lazy" onerror="this.remove()">Python</a>
+            <a class="skill" href="https://www.sqlite.org/index.html" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/sqlite/sqlite-original.svg" alt="" loading="lazy" onerror="this.remove()">SQL</a>
+            <a class="skill" href="https://en.cppreference.com/w/c" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/c/c-original.svg" alt="" loading="lazy" onerror="this.remove()">C</a>
+            <a class="skill" href="https://en.cppreference.com/w/cpp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/cplusplus/cplusplus-original.svg" alt="" loading="lazy" onerror="this.remove()">C++</a>
+            <a class="skill" href="https://www.rust-lang.org/" target="_blank" rel="noopener"><img class="inv" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/rust/rust-original.svg" alt="" loading="lazy" onerror="this.remove()">Rust</a>
+            <a class="skill" href="https://developer.nvidia.com/cuda-zone" target="_blank" rel="noopener"><svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>CUDA</a>
+            <a class="skill" href="https://numpy.org/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/numpy/numpy-original.svg" alt="" loading="lazy" onerror="this.remove()">Numpy</a>
+            <a class="skill" href="https://pandas.pydata.org/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/pandas/pandas-original.svg" alt="" loading="lazy" onerror="this.remove()">Pandas</a>
+            <a class="skill" href="https://scikit-learn.org/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/scikitlearn/scikitlearn-original.svg" alt="" loading="lazy" onerror="this.remove()">Scikit-learn</a>
+            <a class="skill" href="https://pytorch.org/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/pytorch/pytorch-original.svg" alt="" loading="lazy" onerror="this.remove()">Pytorch</a>
+            <a class="skill" href="https://www.tensorflow.org/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/tensorflow/tensorflow-original.svg" alt="" loading="lazy" onerror="this.remove()">TensorFlow</a>
+            <a class="skill" href="https://www.langchain.com/" target="_blank" rel="noopener"><svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>LangChain</a>
+            <a class="skill" href="https://matplotlib.org/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/matplotlib/matplotlib-original.svg" alt="" loading="lazy" onerror="this.remove()">Matplotlib</a>
+            <a class="skill" href="https://seaborn.pydata.org/" target="_blank" rel="noopener"><svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-6 4 3 4-8"/></svg>Seaborn</a>
+            <a class="skill" href="https://redis.io/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/redis/redis-original.svg" alt="" loading="lazy" onerror="this.remove()">Redis</a>
+            <a class="skill" href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/html5/html5-original.svg" alt="" loading="lazy" onerror="this.remove()">HTML/CSS</a>
+            <a class="skill" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/javascript/javascript-original.svg" alt="" loading="lazy" onerror="this.remove()">JavaScript</a>
+            <a class="skill" href="https://nodejs.org/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nodejs/nodejs-original.svg" alt="" loading="lazy" onerror="this.remove()">Node.js</a>
+            <a class="skill" href="https://react.dev/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/react/react-original.svg" alt="" loading="lazy" onerror="this.remove()">React</a>
+            <a class="skill" href="https://nextjs.org/" target="_blank" rel="noopener"><img class="inv" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nextjs/nextjs-original.svg" alt="" loading="lazy" onerror="this.remove()">Next.js</a>
+            <a class="skill" href="https://tailwindcss.com/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/tailwindcss/tailwindcss-original.svg" alt="" loading="lazy" onerror="this.remove()">Tailwind CSS</a>
+            <a class="skill" href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/fastapi/fastapi-original.svg" alt="" loading="lazy" onerror="this.remove()">FastAPI</a>
+            <a class="skill" href="https://flask.palletsprojects.com/" target="_blank" rel="noopener"><img class="inv" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/flask/flask-original.svg" alt="" loading="lazy" onerror="this.remove()">Flask</a>
+            <a class="skill" href="https://www.djangoproject.com/" target="_blank" rel="noopener"><img class="inv" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/django/django-plain.svg" alt="" loading="lazy" onerror="this.remove()">Django</a>
+            <a class="skill" href="https://www.postgresql.org/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/postgresql/postgresql-original.svg" alt="" loading="lazy" onerror="this.remove()">PostgreSQL</a>
+            <a class="skill" href="https://nginx.org/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nginx/nginx-original.svg" alt="" loading="lazy" onerror="this.remove()">Nginx</a>
+        </div>
+    </section>
+    <section id="projects" class="projects reveal" aria-labelledby="projects-heading">
+      <span class="ghost" aria-hidden="true" data-speed="0.12">BUILD</span>
+      <p class="section-tag">// 03. selected work</p>
+      <h2 id="projects-heading">Projects with <span class="grad">teeth</span></h2>
       <div class="projects-grid">
-        <div class="project">
+        <article class="project spotlight">
+            <div class="card-top"><span class="proj-index">01</span><span class="proj-arrow" aria-hidden="true">↗</span></div>
             <h3>EUROSAT Land Type Classification</h3>
             <p>
                 A deep learning-based image classification system built on the EuroSAT dataset to identify land-use categories
@@ -95,8 +186,14 @@
             </p>
             <p><strong>Focus:</strong> Image classification, representation learning</p>
             <p><strong>Stack:</strong> Python, PyTorch, Computer Vision</p>
-        </div>
-          <div class="project">
+            <div class="tags"><span>PyTorch</span><span>CNNs</span><span>EuroSAT</span></div>
+            <p class="project-links">
+                <!-- TODO: replace with direct repo URL once public, e.g. https://github.com/Eleawa/eurosat-classifier -->
+                <a href="https://github.com/Eleawa" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a>
+            </p>
+        </article>
+          <article class="project spotlight">
+              <div class="card-top"><span class="proj-index">02</span><span class="proj-arrow" aria-hidden="true">↗</span></div>
               <h3>Wav2Lip + AnimateDiff Pipeline</h3>
               <p>
                   A custom pipeline combining Wav2Lip and AnimateDiff to generate synchronized lip movements
@@ -110,19 +207,136 @@
               </p>
               <p><strong>Focus:</strong> Audio-visual synchronization, generative video models</p>
               <p><strong>Stack:</strong> Python, PyTorch, Diffusion Models, Audio Processing</p>
-          </div>
+              <div class="tags"><span>Diffusion</span><span>Wav2Lip</span><span>Video Gen</span></div>
+              <p class="project-links">
+                  <!-- TODO: replace with direct repo URL once public -->
+                  <a href="https://github.com/Eleawa" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a>
+              </p>
+          </article>
       </div>
     </section>
-    <section id="contact" class="contact">
-        <h2>Contact</h2>
-        <p>If you’d like to get in touch, feel free to reach out via email:</p>
-        <p>
-            <a href="mailto:your.email@example.com">eleawap@gmail.com</a>
-        </p>
+    <section id="volunteering" class="experience reveal" aria-labelledby="volunteering-heading">
+        <span class="ghost" aria-hidden="true" data-speed="0.12">TEACH</span>
+        <p class="section-tag">// 04. volunteering</p>
+        <h2 id="volunteering-heading">Giving <span class="grad">back</span></h2>
+        <article class="project spotlight">
+            <div class="card-top"><span class="proj-index">Instructor</span><svg class="card-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 10v6"/></svg></div>
+            <img class="org-logo" src="mam-logo.png" alt="Modern Academy in Maadi logo" loading="lazy" width="640" height="303">
+            <h3>Data Analysis & AI Instructor — GDG on Campus</h3>
+            <p>Modern Academy in Maadi, Department of Computer Science</p>
+            <p>
+                I teach data analysis and AI — from Python and data wrangling to machine learning
+                fundamentals — helping students go from theory to hands-on projects.
+            </p>
+            <div class="tags"><span>Teaching</span><span>Data Analysis</span><span>Machine Learning</span></div>
+            <p class="project-links">
+                <a href="https://gdg.community.dev/gdg-on-campus-modern-academy-in-maadi-department-of-computer-science-maadi-egypt" target="_blank" rel="noopener">GDG Chapter <span aria-hidden="true">→</span></a>
+                &nbsp;·&nbsp;
+                <a href="https://mng.modern-academy.edu.eg/" target="_blank" rel="noopener">Modern Academy <span aria-hidden="true">→</span></a>
+            </p>
+        </article>
     </section>
+    <section id="services" class="services reveal" aria-labelledby="services-heading">
+        <span class="ghost" aria-hidden="true" data-speed="0.12">SHIP</span>
+        <p class="section-tag">// 05. services</p>
+        <h2 id="services-heading">What I can <span class="grad">do for you</span></h2>
+        <div class="services-grid">
+        <article class="project spotlight">
+            <div class="card-top"><svg class="card-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><path d="M7 7.5 10 10.5M7 16.5 10 13.5M14 12h3"/></svg><span>01</span></div>
+            <h3>ML Model Development</h3>
+            <p>Custom models designed, trained, and evaluated around your data — from baselines to production-minded pipelines.</p>
+            <div class="tags"><span>PyTorch</span><span>Fine-tuning</span><span>Evaluation</span></div>
+        </article>
+        <article class="project spotlight">
+            <div class="card-top"><svg class="card-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M7 13v4M12 9v8M17 5v12"/></svg><span>02</span></div>
+            <h3>Data Analysis & Pipelines</h3>
+            <p>Exploratory analysis, cleaning, and ETL that turn raw data into decisions — with clear visuals and reports.</p>
+            <div class="tags"><span>Pandas</span><span>ETL</span><span>Dashboards</span></div>
+        </article>
+        <article class="project spotlight">
+            <div class="card-top"><svg class="card-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/></svg><span>03</span></div>
+            <h3>Backend Development</h3>
+            <p>Fast, clean APIs and services with FastAPI or Django — backed by PostgreSQL, Redis, and Nginx.</p>
+            <div class="tags"><span>FastAPI</span><span>PostgreSQL</span><span>Nginx</span></div>
+        </article>
+        <article class="project spotlight">
+            <div class="card-top"><svg class="card-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>04</span></div>
+            <h3>AI Tutoring & Mentoring</h3>
+            <p>1-on-1 or group sessions on Python, data analysis, and machine learning — theory tied to hands-on projects.</p>
+            <div class="tags"><span>Python</span><span>ML Basics</span><span>Projects</span></div>
+        </article>
+        </div>
+        <div class="hero-cta">
+            <a class="btn btn-primary" href="#contact">Request a service <span aria-hidden="true">→</span></a>
+        </div>
+    </section>
+    <section id="contact" class="contact reveal" aria-labelledby="contact-heading">
+        <span class="ghost" aria-hidden="true" data-speed="0.1">HELLO</span>
+        <p class="section-tag">// 06. contact</p>
+        <div class="contact-card spotlight">
+        <h2 id="contact-heading">Let's build something <span class="grad">sick.</span></h2>
+        <p>Fast replies. No recruiter spam energy. If it's about AI, systems, or backends — I'm in.</p>
+        <form class="compose" id="compose-form">
+            <div class="compose-row">
+                <span class="compose-label" aria-hidden="true">To</span>
+                <span class="compose-to">eleawap@gmail.com</span>
+                <button class="btn btn-secondary compose-copy" id="copy-email" type="button" aria-live="polite">Copy</button>
+            </div>
+            <label class="compose-row" for="compose-subject">
+                <span class="compose-label">Subject</span>
+                <input id="compose-subject" name="subject" type="text" placeholder="Project idea, question, hello…" autocomplete="off" maxlength="120">
+            </label>
+            <label class="compose-row compose-body" for="compose-body">
+                <span class="compose-label">Body</span>
+                <textarea id="compose-body" name="body" rows="3" placeholder="A sentence or two about what you want to build…"></textarea>
+            </label>
+            <div class="hero-cta compose-send">
+                <button class="btn btn-primary" type="submit">Compose email <span aria-hidden="true">→</span></button>
+            </div>
+        </form>
+        <div class="contact-social">
+            <a class="social-btn" href="https://github.com/Eleawa/" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+            <a class="social-btn" href="https://www.linkedin.com/in/ahmed-eleawa/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>LinkedIn</a>
+        </div>
+        </div>
+    </section>
+    </main>
     <footer>
-        <p>© 2026 Ahmed Eleawa</p>
+        <div class="footer-inner">
+        <p class="footer-links">
+            <a href="#about">About</a> ·
+            <a href="#skills">Skills</a> ·
+            <a href="#projects">Projects</a> ·
+            <a href="#volunteering">Volunteering</a> ·
+            <a href="#services">Services</a> ·
+            <a href="#contact">Contact</a>
+        </p>
+        <div class="footer-social">
+            <a href="https://github.com/Eleawa/" target="_blank" rel="noopener">GitHub</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://www.linkedin.com/in/ahmed-eleawa/" target="_blank" rel="noopener">LinkedIn</a>
+            <span aria-hidden="true">·</span>
+            <a href="mailto:eleawap@gmail.com">Email</a>
+        </div>
+        <p>© <span id="year">2026</span> Ahmed Eleawa</p>
+        <p><a class="back-to-top" href="#home">Back to top ↑</a></p>
+        </div>
     </footer>
-    <script src="script.js"></script>
+    <div class="terminal" id="terminal" role="dialog" aria-label="Terminal" hidden>
+        <div class="term-head"><span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>visitor@eleawa:~</span><span class="term-esc">esc to close</span></div>
+        <div class="term-body" id="term-body" aria-live="polite"></div>
+        <form class="term-input-row" id="term-form">
+            <span class="term-prompt" aria-hidden="true">$</span>
+            <input id="term-input" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal input" placeholder="type 'help'…">
+        </form>
+    </div>
+    <div class="palette-backdrop" id="palette" hidden>
+        <div class="palette" role="dialog" aria-modal="true" aria-label="Quick actions">
+            <input id="palette-input" autocomplete="off" spellcheck="false" aria-label="Search actions" placeholder="Type a command or search…">
+            <ul id="palette-list" role="listbox" aria-label="Actions"></ul>
+            <p class="palette-hint"><kbd>↑↓</kbd> navigate · <kbd>↵</kbd> run · <kbd>esc</kbd> close</p>
+        </div>
+    </div>
+    <script src="script.js" defer></script>
 </body>
 </html>

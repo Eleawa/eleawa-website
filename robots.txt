@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eleawa.github.io/eleawa-website/sitemap.xml
