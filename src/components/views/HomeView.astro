@@ -1,0 +1,136 @@
+---
+import { MARQUEE_ITEMS, SITE } from '../../data/portfolio';
+
+const marqueeLine = `${MARQUEE_ITEMS.join(' ✦ ')} ✦\u00A0`;
+---
+
+<section id="home" class="view hero is-active" role="tabpanel" aria-labelledby="home-heading" data-view="home" data-title="Home">
+  <div class="view-inner hero-inner">
+    <div class="hero-emblem" aria-hidden="true">
+      <svg viewBox="0 0 920 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="ringGlow" x1="12%" y1="10%" x2="88%" y2="90%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+            <stop offset="28%" stop-color="#d4d8e2" stop-opacity="0.18"/>
+            <stop offset="52%" stop-color="#ffffff" stop-opacity="0.08"/>
+            <stop offset="76%" stop-color="#dfe3ec" stop-opacity="0.22"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0.78"/>
+          </linearGradient>
+          <linearGradient id="axisV" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+            <stop offset="50%" stop-color="#ffffff" stop-opacity="0.16"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+          </linearGradient>
+          <linearGradient id="axisH" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.05"/>
+            <stop offset="50%" stop-color="#ffffff" stop-opacity="0.18"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0.68"/>
+          </linearGradient>
+          <linearGradient id="orbitThin" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+            <stop offset="50%" stop-color="#ffffff" stop-opacity="0.34"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+          </linearGradient>
+          <filter id="softHalo" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="6" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+          <clipPath id="sphereClip">
+            <circle cx="460" cy="460" r="392"/>
+          </clipPath>
+        </defs>
+
+        <g class="emblem-grid" clip-path="url(#sphereClip)" stroke="#ffffff" stroke-opacity="0.075" stroke-width="0.8" stroke-dasharray="5 7">
+          <line x1="160" y1="70" x2="160" y2="850"/>
+          <line x1="260" y1="70" x2="260" y2="850"/>
+          <line x1="360" y1="70" x2="360" y2="850"/>
+          <line x1="560" y1="70" x2="560" y2="850"/>
+          <line x1="660" y1="70" x2="660" y2="850"/>
+          <line x1="760" y1="70" x2="760" y2="850"/>
+          <line x1="70" y1="160" x2="850" y2="160"/>
+          <line x1="70" y1="260" x2="850" y2="260"/>
+          <line x1="70" y1="360" x2="850" y2="360"/>
+          <line x1="70" y1="560" x2="850" y2="560"/>
+          <line x1="70" y1="660" x2="850" y2="660"/>
+          <line x1="70" y1="760" x2="850" y2="760"/>
+        </g>
+
+        <circle class="emblem-ring" cx="460" cy="460" r="392" stroke="url(#ringGlow)" stroke-width="1.5" filter="url(#softHalo)"/>
+        <circle class="emblem-ring" cx="460" cy="460" r="392" stroke="url(#ringGlow)" stroke-width="0.9"/>
+
+        <ellipse class="emblem-orbit" cx="460" cy="460" rx="442" ry="188" transform="rotate(-34 460 460)" stroke="url(#orbitThin)" stroke-width="1"/>
+        <circle class="emblem-node" cx="242" cy="316" r="2.6" fill="#ffffff" fill-opacity="0.7" filter="url(#softHalo)"/>
+        <circle class="emblem-node" cx="662" cy="186" r="2.2" fill="#ffffff" fill-opacity="0.65"/>
+
+        <line class="emblem-axis" x1="460" y1="840" x2="460" y2="82" stroke="url(#axisV)" stroke-width="1.4"/>
+        <path class="emblem-arrow" d="M452 102 L460 74 L468 102 L460 95 Z" fill="#ffffff" fill-opacity="0.78"/>
+        <text class="emblem-label" x="478" y="114" fill="#ffffff" fill-opacity="0.68" font-family="STIX Two Text, Georgia, serif" font-style="italic" font-size="34">y</text>
+
+        <line class="emblem-axis" x1="80" y1="460" x2="862" y2="460" stroke="url(#axisH)" stroke-width="1.4"/>
+        <path class="emblem-arrow" d="M842 452 L870 460 L842 468 L849 460 Z" fill="#ffffff" fill-opacity="0.78"/>
+        <text class="emblem-label" x="844" y="502" fill="#ffffff" fill-opacity="0.68" font-family="STIX Two Text, Georgia, serif" font-style="italic" font-size="34">x</text>
+
+        <path class="emblem-star" d="M126 308 L130 322 L144 326 L130 330 L126 344 L122 330 L108 326 L122 322 Z" fill="#ffffff" fill-opacity="0.34"/>
+        <path class="emblem-star" d="M776 122 L779 132 L789 135 L779 138 L776 148 L773 138 L763 135 L773 132 Z" fill="#ffffff" fill-opacity="0.3"/>
+        <path class="emblem-star" d="M768 672 L771 681 L780 684 L771 687 L768 696 L765 687 L756 684 L765 681 Z" fill="#ffffff" fill-opacity="0.3"/>
+        <path class="emblem-star" d="M168 748 L172 762 L186 766 L172 770 L168 784 L164 770 L150 766 L164 762 Z" fill="#ffffff" fill-opacity="0.26"/>
+      </svg>
+    </div>
+
+    <div class="ghost ghost-hero" aria-hidden="true">Eleawa</div>
+
+    <div class="hero-term">
+      <div class="hero-term-head" aria-hidden="true">
+        <span class="hero-term-dots"><i></i><i></i><i></i></span>
+        <span>visitor@eleawa:~</span>
+        <span class="hero-term-coord">e<sup>iπ</sup> + 1 = 0</span>
+      </div>
+      <div class="hero-term-body">
+        <p class="typing" id="typing">Hello, World!</p>
+        <p class="hero-prompt" id="boot-prompt-1" aria-hidden="true">
+          <span class="p-sym">$</span> <span id="boot-cmd-1"></span><span class="p-caret">▊</span>
+        </p>
+        <h1 id="home-heading" class="boot-line">
+          <span class="hero-prefix">I'm</span>
+          <span class="grad hero-script">{SITE.name}</span>
+        </h1>
+        <svg class="hero-flourish boot-line" viewBox="0 0 540 26" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="flourishGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+              <stop offset="28%" stop-color="#d8dce6" stop-opacity="0.38"/>
+              <stop offset="50%" stop-color="#ffffff" stop-opacity="0.82"/>
+              <stop offset="72%" stop-color="#d8dce6" stop-opacity="0.38"/>
+              <stop offset="100%" stop-color="#ffffff" stop-opacity="0.9"/>
+            </linearGradient>
+          </defs>
+          <path class="flourish-path" d="M14 16 C110 24, 195 6, 270 13 C345 20, 430 4, 526 11" stroke="url(#flourishGrad)" stroke-width="1.35" stroke-linecap="round"/>
+          <circle class="flourish-dot flourish-dot-start" cx="14" cy="16" r="3.4" fill="#ffffff"/>
+          <circle class="flourish-dot flourish-dot-end" cx="526" cy="11" r="3.4" fill="#ffffff"/>
+        </svg>
+        <p class="hero-prompt" id="boot-prompt-2" aria-hidden="true">
+          <span class="p-sym">$</span> <span id="boot-cmd-2"></span><span class="p-caret">▊</span>
+        </p>
+        <p class="subtitle boot-line">{SITE.subtitle}</p>
+        <div class="hero-cta boot-line">
+          <a class="btn btn-primary" href="#projects" data-view-target="projects">
+            View Projects <span aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn-secondary" href="#contact" data-view-target="contact">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>{marqueeLine}</span>
+        <span>{marqueeLine}</span>
+      </div>
+    </div>
+  </div>
+</section>

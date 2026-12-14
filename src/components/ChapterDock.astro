@@ -1,0 +1,31 @@
+---
+import { VIEWS } from '../data/portfolio';
+---
+
+<nav class="chapter-dock" aria-label="Section pager">
+  <button class="dock-btn" id="dock-prev" type="button" aria-label="Previous section">
+    <span class="dock-arrow" aria-hidden="true">←</span>
+    <span class="dock-label" id="dock-prev-label">{VIEWS[VIEWS.length - 1].title}</span>
+  </button>
+
+  <div class="dock-center">
+    <span class="dock-counter" id="dock-counter" aria-live="polite">01 / {String(VIEWS.length).padStart(2, '0')}</span>
+    <div class="dock-dots" role="tablist" aria-label="Quick section dots">
+      {VIEWS.map((view) => (
+        <button
+          class="dock-dot"
+          type="button"
+          data-view-target={view.id}
+          aria-label={view.title}
+          title={`${view.index} · ${view.title}`}
+        ></button>
+      ))}
+    </div>
+    <span class="dock-keys" aria-hidden="true">← →</span>
+  </div>
+
+  <button class="dock-btn dock-btn-next" id="dock-next" type="button" aria-label="Next section">
+    <span class="dock-label" id="dock-next-label">{VIEWS[1].title}</span>
+    <span class="dock-arrow" aria-hidden="true">→</span>
+  </button>
+</nav>

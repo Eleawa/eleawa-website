@@ -1,0 +1,38 @@
+---
+import Layout from '../layouts/Layout.astro';
+import BackgroundCosmos from '../components/BackgroundCosmos.astro';
+import MathField from '../components/MathField.astro';
+import Navbar from '../components/Navbar.astro';
+import ChapterDock from '../components/ChapterDock.astro';
+import CommandPalette from '../components/CommandPalette.astro';
+import HomeView from '../components/views/HomeView.astro';
+import AboutView from '../components/views/AboutView.astro';
+import SkillsView from '../components/views/SkillsView.astro';
+import ProjectsView from '../components/views/ProjectsView.astro';
+import VolunteeringView from '../components/views/VolunteeringView.astro';
+import ServicesView from '../components/views/ServicesView.astro';
+import ContactView from '../components/views/ContactView.astro';
+---
+
+<Layout>
+  <BackgroundCosmos />
+  <MathField />
+  <Navbar />
+
+  <main id="main" class="stage">
+    <HomeView />
+    <AboutView />
+    <SkillsView />
+    <ProjectsView />
+    <VolunteeringView />
+    <ServicesView />
+    <ContactView />
+  </main>
+
+  <ChapterDock />
+  <CommandPalette />
+
+  <script>
+    import '../scripts/stage';
+  </script>
+</Layout>

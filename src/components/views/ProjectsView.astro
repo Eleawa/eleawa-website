@@ -1,0 +1,33 @@
+---
+import { PROJECTS } from '../../data/portfolio';
+---
+
+<section id="projects" class="view projects" role="tabpanel" aria-labelledby="projects-heading" data-view="projects" data-title="Projects" aria-hidden="true" inert>
+  <div class="view-inner">
+    <span class="ghost" aria-hidden="true">Build</span>
+    <p class="section-tag">// 03. selected work</p>
+    <h2 id="projects-heading">Projects with <span class="grad">teeth</span></h2>
+    <div class="projects-grid">
+      {PROJECTS.map((project) => (
+        <article class="project spotlight anim-item">
+          <div class="card-top">
+            <span class="proj-index">{project.index}</span>
+            <span class="proj-arrow" aria-hidden="true">↗</span>
+          </div>
+          <h3>{project.title}</h3>
+          {project.paragraphs.map((p) => <p>{p}</p>)}
+          <p><strong>Focus:</strong> {project.focus}</p>
+          <p><strong>Stack:</strong> {project.stack}</p>
+          <div class="tags">
+            {project.tags.map((tag) => <span>{tag}</span>)}
+          </div>
+          <p class="project-links">
+            <a href={project.repoUrl} target="_blank" rel="noopener">
+              View on GitHub <span aria-hidden="true">→</span>
+            </a>
+          </p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,151 @@
+---
+import { SITE, VIEWS } from '../data/portfolio';
+---
+
+<!-- Minimal Corner Header (leaves the top cosmos & hero sphere unobstructed) -->
+<header class="site-header">
+  <div class="corner-bar">
+    <div class="corner-left">
+      <a class="logo" href="#home" data-view-target="home" aria-label="Ahmed Eleawa — Home">
+        AE<span>✦</span>
+      </a>
+      <span class="corner-divider" aria-hidden="true"></span>
+      <button
+        class="corner-chapter"
+        id="header-chapter-btn"
+        type="button"
+        aria-label="Open navigation menu"
+      >
+        <span class="corner-chapter-idx" id="header-chapter-idx">01</span>
+        <span class="corner-chapter-sep" aria-hidden="true">·</span>
+        <span class="corner-chapter-name" id="header-chapter-name">Home</span>
+      </button>
+    </div>
+
+    <div class="corner-right">
+      <button
+        class="cmdk-trigger"
+        id="cmdk-btn"
+        type="button"
+        aria-label="Quick navigation (Ctrl+K)"
+        title="Quick Jump (Ctrl/⌘ + K)"
+      >
+        <span aria-hidden="true">⌘K</span>
+      </button>
+      <button
+        class="menu-trigger"
+        id="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-overlay"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="menu-trigger-label" id="menu-trigger-label">Menu</span>
+        <span class="menu-trigger-icon" aria-hidden="true">
+          <i class="menu-line menu-line-top"></i>
+          <i class="menu-line menu-line-bot"></i>
+        </span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Full-Screen Celestial Editorial Index Overlay -->
+<div
+  class="nav-overlay"
+  id="nav-overlay"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Site index navigation"
+  hidden
+>
+  <div class="nav-overlay-bg" aria-hidden="true">
+    <div class="nav-overlay-grid"></div>
+    <svg class="nav-overlay-astrolabe" viewBox="0 0 700 700" fill="none">
+      <defs>
+        <linearGradient id="overlayRingGrad" x1="10%" y1="10%" x2="90%" y2="90%">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity="0.52"/>
+          <stop offset="50%" stop-color="#ffffff" stop-opacity="0.1"/>
+          <stop offset="100%" stop-color="#ffffff" stop-opacity="0.48"/>
+        </linearGradient>
+      </defs>
+      <circle class="ov-draw" cx="350" cy="350" r="290" stroke="url(#overlayRingGrad)" stroke-width="1.1"/>
+      <circle class="ov-draw" cx="350" cy="350" r="205" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8" stroke-dasharray="4 8"/>
+      <ellipse class="ov-draw" cx="350" cy="350" rx="330" ry="135" transform="rotate(-28 350 350)" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.9"/>
+      <line class="ov-draw" x1="350" y1="30" x2="350" y2="670" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+      <line class="ov-draw" x1="30" y1="350" x2="670" y2="350" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+      <path class="ov-star" d="M555 145 L558 156 L569 159 L558 162 L555 173 L552 162 L541 159 L552 156 Z" fill="#ffffff" fill-opacity="0.4"/>
+      <path class="ov-star" d="M148 532 L150.5 541 L159.5 543.5 L150.5 546 L148 555 L145.5 546 L136.5 543.5 L145.5 541 Z" fill="#ffffff" fill-opacity="0.32"/>
+    </svg>
+  </div>
+
+  <div class="nav-overlay-inner">
+    <nav class="nav-overlay-col-main" aria-label="Chapters">
+      <p class="ov-kicker">// index · chapters</p>
+      <ul class="ov-list" role="tablist" aria-label="Portfolio sections">
+        {VIEWS.map((view) => (
+          <li class="ov-item">
+            <a
+              class="ov-link nav-link"
+              href={`#${view.id}`}
+              data-view-target={view.id}
+              data-tagline={view.tagline}
+              data-formula={view.formula}
+              data-index={view.index}
+              role="tab"
+              aria-selected="false"
+              aria-controls={view.id}
+            >
+              <span class="ov-num">{view.index}</span>
+              <span class="ov-title">{view.title}</span>
+              <span class="ov-star-mark" aria-hidden="true">✦</span>
+              <span class="ov-tagline">{view.tagline}</span>
+              <span class="ov-rule" aria-hidden="true"></span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <aside class="nav-overlay-col-meta">
+      <div class="ov-meta-card ov-reveal">
+        <p class="ov-kicker">// theorem · preview</p>
+        <p class="ov-preview-chapter" id="ov-preview-chapter">01 · Home</p>
+        <p class="ov-preview-tagline" id="ov-preview-tagline">{VIEWS[0].tagline}</p>
+        <p class="ov-preview-formula" id="ov-preview-formula" aria-hidden="true">e<sup>iπ</sup> + 1 = 0</p>
+      </div>
+
+      <div class="ov-meta-block ov-reveal">
+        <p class="ov-kicker">// connect</p>
+        <ul class="ov-social-list">
+          <li>
+            <a href={SITE.github} target="_blank" rel="noopener">
+              <span>GitHub</span><span aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href={SITE.linkedin} target="_blank" rel="noopener">
+              <span>LinkedIn</span><span aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href={`mailto:${SITE.email}`}>
+              <span>{SITE.email}</span><span aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="ov-meta-block ov-shortcuts ov-reveal">
+        <p class="ov-kicker">// shortcuts</p>
+        <div class="ov-shortcut-grid">
+          <span><kbd>←</kbd> <kbd>→</kbd> step</span>
+          <span><kbd>1</kbd>–<kbd>7</kbd> jump</span>
+          <span><kbd>M</kbd> menu</span>
+          <span><kbd>⌘K</kbd> search</span>
+          <span><kbd>Esc</kbd> close</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>

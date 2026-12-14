@@ -1,0 +1,32 @@
+<!-- Fixed obsidian cosmos, subtle silver moonlight halos, dashed grid & rotating orbits -->
+<div class="bg" aria-hidden="true">
+    <canvas id="particles"></canvas>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+    <svg class="bg-orbits" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" fill="none">
+        <defs>
+            <linearGradient id="orbitGradA" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+                <stop offset="35%" stop-color="#ffffff" stop-opacity="0.16"/>
+                <stop offset="65%" stop-color="#ffffff" stop-opacity="0.06"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="orbitGradB" x1="100%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+                <stop offset="50%" stop-color="#ffffff" stop-opacity="0.12"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+            </linearGradient>
+        </defs>
+        <g class="bg-orbits-group">
+            <ellipse cx="800" cy="500" rx="760" ry="260" transform="rotate(-18 800 500)" stroke="url(#orbitGradA)" stroke-width="1"/>
+            <ellipse cx="800" cy="500" rx="680" ry="340" transform="rotate(14 800 500)" stroke="url(#orbitGradB)" stroke-width="0.8" stroke-dasharray="4 8"/>
+            <circle cx="240" cy="240" r="2.2" fill="#ffffff" fill-opacity="0.45"/>
+            <circle cx="1370" cy="720" r="2" fill="#ffffff" fill-opacity="0.38"/>
+            <path d="M1420 170 L1423 182 L1435 185 L1423 188 L1420 200 L1417 188 L1405 185 L1417 182 Z" fill="#ffffff" fill-opacity="0.22"/>
+            <path d="M160 760 L162.5 770 L172.5 772.5 L162.5 775 L160 785 L157.5 775 L147.5 772.5 L157.5 770 Z" fill="#ffffff" fill-opacity="0.18"/>
+        </g>
+    </svg>
+    <div class="noise"></div>
+</div>

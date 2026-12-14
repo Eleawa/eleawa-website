@@ -1,0 +1,50 @@
+---
+import { SERVICES } from '../../data/portfolio';
+---
+
+<section id="services" class="view services" role="tabpanel" aria-labelledby="services-heading" data-view="services" data-title="Services" aria-hidden="true" inert>
+  <div class="view-inner">
+    <span class="ghost" aria-hidden="true">Ship</span>
+    <p class="section-tag">// 05. services</p>
+    <h2 id="services-heading">What I can <span class="grad">do for you</span></h2>
+    <div class="services-grid">
+      {SERVICES.map((service) => (
+        <article class="project spotlight anim-item">
+          <div class="card-top">
+            {service.icon === 'network' && (
+              <svg class="card-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="5" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><path d="M7 7.5 10 10.5M7 16.5 10 13.5M14 12h3"/>
+              </svg>
+            )}
+            {service.icon === 'chart' && (
+              <svg class="card-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M7 13v4M12 9v8M17 5v12"/>
+              </svg>
+            )}
+            {service.icon === 'code' && (
+              <svg class="card-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/>
+              </svg>
+            )}
+            {service.icon === 'chat' && (
+              <svg class="card-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            )}
+            <span>{service.index}</span>
+          </div>
+          <h3>{service.title}</h3>
+          <p>{service.description}</p>
+          <div class="tags">
+            {service.tags.map((tag) => <span>{tag}</span>)}
+          </div>
+        </article>
+      ))}
+    </div>
+    <div class="hero-cta anim-item">
+      <a class="btn btn-primary" href="#contact" data-view-target="contact">
+        Request a service <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+</section>

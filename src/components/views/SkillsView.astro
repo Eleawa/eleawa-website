@@ -1,0 +1,42 @@
+---
+import { SKILLS } from '../../data/portfolio';
+---
+
+<section id="skills" class="view skills" role="tabpanel" aria-labelledby="skills-heading" data-view="skills" data-title="Skills" aria-hidden="true" inert>
+  <div class="view-inner">
+    <span class="ghost" aria-hidden="true">Stack</span>
+    <p class="section-tag">// 02. arsenal</p>
+    <h2 id="skills-heading">Technical <span class="grad">Skills</span></h2>
+    <div class="skills-list">
+      {SKILLS.map((skill) => (
+        <a class="skill anim-chip" href={skill.href} target="_blank" rel="noopener">
+          {skill.iconUrl && (
+            <img
+              class={skill.invert ? 'inv' : undefined}
+              src={skill.iconUrl}
+              alt=""
+              loading="lazy"
+              onerror="this.remove()"
+            />
+          )}
+          {skill.svgIcon === 'cuda' && (
+            <svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/>
+            </svg>
+          )}
+          {skill.svgIcon === 'langchain' && (
+            <svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+            </svg>
+          )}
+          {skill.svgIcon === 'seaborn' && (
+            <svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 3v18h18"/><path d="m7 15 4-6 4 3 4-8"/>
+            </svg>
+          )}
+          {skill.name}
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

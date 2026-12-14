@@ -1,0 +1,135 @@
+<!-- Panoramic scattered mathematical equations & geometric diagrams (shifts with GSAP parallax per view) -->
+<div class="math-field" aria-hidden="true">
+    <div class="math-layer math-layer-back">
+        <div class="math-item" style="top: 14%; left: 3%; --rot: -3deg; --op: 0.30; --size: 1.15rem;">
+            <span class="eq">
+                <span class="lim"><span class="lim-top">lim</span><span class="lim-sub">x → 0</span></span>
+                <span class="frac"><span><span class="op">sin</span> x</span><span>x</span></span>
+                <span class="op">= 1</span>
+            </span>
+        </div>
+
+        <div class="math-item" style="top: 16%; right: 4%; --rot: 2deg; --op: 0.32; --size: 1.32rem;">
+            <span class="eq">
+                <span class="m">e<sup>iπ</sup></span> <span class="op">+ 1 = 0</span>
+            </span>
+        </div>
+
+        <div class="math-item" style="top: 79%; left: 3%; --rot: 1.5deg; --op: 0.27; --size: 1.02rem;">
+            <span class="eq">
+                <span class="m">f′(x)</span> <span class="op">=</span>
+                <span class="lim"><span class="lim-top">lim</span><span class="lim-sub">h → 0</span></span>
+                <span class="frac"><span>f(x <span class="op">+</span> h) <span class="op">−</span> f(x)</span><span>h</span></span>
+            </span>
+        </div>
+
+        <div class="math-item" style="top: 78%; right: 4%; --rot: -2deg; --op: 0.28; --size: 1.24rem;">
+            <span class="eq">
+                <span class="big-op">
+                    <span class="int-sym">∫</span>
+                    <span class="int-bounds"><span>b</span><span>a</span></span>
+                </span>
+                <span class="m">f(x) dx</span>
+            </span>
+        </div>
+
+        <div class="math-item" style="top: 46%; left: 1.5%; --rot: -2.5deg; --op: 0.24; --size: 1.06rem;">
+            <span class="eq">
+                <span class="big-op">
+                    <span class="int-sym">∫</span>
+                    <span class="int-bounds"><span>∞</span><span>−∞</span></span>
+                </span>
+                <span class="m">e<sup>−x²</sup> dx</span> <span class="op">= √π</span>
+            </span>
+        </div>
+
+        <div class="math-item" style="top: 44%; right: 2%; --rot: 2deg; --op: 0.24; --size: 1rem;">
+            <span class="eq">
+                <span class="m">P(A <span class="op">|</span> B)</span> <span class="op">=</span>
+                <span class="frac"><span>P(B <span class="op">|</span> A) · P(A)</span><span>P(B)</span></span>
+            </span>
+        </div>
+
+        <div class="math-item" style="top: 22%; left: 103%; --rot: -2deg; --op: 0.26; --size: 1.06rem;">
+            <span class="eq">
+                <span class="sum-wrap"><span class="sum-bound">∞</span><span class="sum-sym">∑</span><span class="sum-bound">n=0</span></span>
+                <span class="frac"><span><span class="m">x<sup>n</sup></span></span><span>n!</span></span>
+                <span class="op">=</span> <span class="m">e<sup>x</sup></span>
+            </span>
+        </div>
+
+        <div class="math-item" style="top: 66%; left: 105%; --rot: 2deg; --op: 0.25; --size: 1rem;">
+            <span class="eq">
+                <span class="m"><span class="op">∇</span><sub>θ</sub> L(θ)</span> <span class="op">=</span>
+                <span class="frac"><span><span class="op">1</span></span><span>N</span></span>
+                <span class="sum-wrap"><span class="sum-bound">N</span><span class="sum-sym">∑</span><span class="sum-bound">i=1</span></span>
+                <span class="m"><span class="op">∇</span><sub>θ</sub> ℓ<sub>i</sub></span>
+            </span>
+        </div>
+
+        <div class="math-item" style="top: 32%; left: 112%; --rot: -1.5deg; --op: 0.24; --size: 1.04rem;">
+            <span class="eq">
+                <span class="m">σ(z)</span> <span class="op">=</span>
+                <span class="frac"><span><span class="op">1</span></span><span><span class="m"><span class="op">1 +</span> e<sup>−z</sup></span></span></span>
+            </span>
+        </div>
+
+        <div class="math-item" style="top: 72%; left: 114%; --rot: 2.5deg; --op: 0.24; --size: 1.04rem;">
+            <span class="eq">
+                <span class="op">det(</span>A <span class="op">−</span> λI<span class="op">) = 0</span>
+            </span>
+        </div>
+    </div>
+
+    <div class="math-layer math-layer-front">
+        <div class="math-item math-diagram" style="top: 56%; right: 2.8%; --rot: 0deg; --op: 0.26;">
+            <svg viewBox="0 0 130 130" width="114" height="114" fill="none">
+                <circle cx="65" cy="65" r="46" stroke="currentColor" stroke-width="0.95" stroke-opacity="0.72"/>
+                <line x1="8" y1="65" x2="122" y2="65" stroke="currentColor" stroke-width="0.8" stroke-opacity="0.55"/>
+                <line x1="65" y1="8" x2="65" y2="122" stroke="currentColor" stroke-width="0.8" stroke-opacity="0.55"/>
+                <line x1="65" y1="65" x2="98" y2="33" stroke="currentColor" stroke-width="1.15"/>
+                <path d="M84 65 A19 19 0 0 0 78.5 51.5" stroke="currentColor" stroke-width="0.95"/>
+                <circle cx="98" cy="33" r="3" fill="currentColor"/>
+                <text x="88" y="59" fill="currentColor" font-family="STIX Two Text, serif" font-style="italic" font-size="14">θ</text>
+            </svg>
+        </div>
+
+        <div class="math-item math-diagram" style="top: 59%; left: 2.2%; --rot: -2deg; --op: 0.25;">
+            <svg viewBox="0 0 140 130" width="118" height="110" fill="none">
+                <g stroke="currentColor" stroke-width="0.95" stroke-opacity="0.75">
+                    <rect x="36" y="42" width="52" height="52"/>
+                    <rect x="54" y="24" width="52" height="52" stroke-opacity="0.45"/>
+                    <line x1="36" y1="42" x2="54" y2="24"/>
+                    <line x1="88" y1="42" x2="106" y2="24"/>
+                    <line x1="36" y1="94" x2="54" y2="76" stroke-dasharray="3 3" stroke-opacity="0.45"/>
+                    <line x1="88" y1="94" x2="106" y2="76"/>
+                    <line x1="54" y1="76" x2="54" y2="8" stroke-opacity="0.65"/>
+                    <path d="M51 13 L54 7 L57 13" stroke-opacity="0.65"/>
+                    <line x1="54" y1="76" x2="128" y2="76" stroke-opacity="0.65"/>
+                    <path d="M123 73 L129 76 L123 79" stroke-opacity="0.65"/>
+                </g>
+            </svg>
+        </div>
+
+        <div class="math-item math-diagram" style="top: 27%; left: 1.8%; --rot: 1deg; --op: 0.22;">
+            <svg viewBox="0 0 210 100" width="166" height="80" fill="none">
+                <line x1="10" y1="84" x2="200" y2="84" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.65"/>
+                <path d="M18 83 C56 83, 74 16, 105 16 C136 16, 154 83, 192 83" stroke="currentColor" stroke-width="1.25"/>
+                <line x1="105" y1="16" x2="105" y2="84" stroke="currentColor" stroke-width="0.85" stroke-dasharray="4 4" stroke-opacity="0.65"/>
+                <circle cx="105" cy="16" r="2.4" fill="currentColor"/>
+                <text x="101" y="96" fill="currentColor" font-family="STIX Two Text, serif" font-style="italic" font-size="12" fill-opacity="0.78">μ</text>
+            </svg>
+        </div>
+
+        <div class="math-item" style="top: 29%; right: 2.2%; --rot: -1.5deg; --op: 0.24; --size: 0.94rem;">
+            <span class="eq">
+                <span class="op">softmax(</span><span class="frac"><span><span class="m">QK<sup>⊤</sup></span></span><span><span class="m"><span class="op">√</span>d<sub>k</sub></span></span></span><span class="op">)</span>V
+            </span>
+        </div>
+
+        <span class="math-sparkle" style="top: 22%; left: 16%; --s: 13px;">✦</span>
+        <span class="math-sparkle" style="top: 25%; right: 17%; --s: 11px;">✦</span>
+        <span class="math-sparkle" style="top: 72%; left: 15%; --s: 12px;">✦</span>
+        <span class="math-sparkle" style="top: 70%; right: 14%; --s: 14px;">✦</span>
+    </div>
+</div>

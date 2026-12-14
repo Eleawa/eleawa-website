@@ -1,0 +1,22 @@
+<div class="terminal" id="terminal" role="dialog" aria-label="Terminal" hidden>
+  <div class="term-head">
+    <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span>visitor@eleawa:~</span>
+    <span class="term-esc">esc to close</span>
+  </div>
+  <div class="term-body" id="term-body" aria-live="polite"></div>
+  <form class="term-input-row" id="term-form">
+    <span class="term-prompt" aria-hidden="true">$</span>
+    <input id="term-input" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal input" placeholder="type 'help'…" />
+  </form>
+</div>
+
+<div class="palette-backdrop" id="palette" hidden>
+  <div class="palette" role="dialog" aria-modal="true" aria-label="Quick actions">
+    <input id="palette-input" autocomplete="off" spellcheck="false" aria-label="Search actions" placeholder="Type a section or action…" />
+    <ul id="palette-list" role="listbox" aria-label="Actions"></ul>
+    <p class="palette-hint">
+      <kbd>↑↓</kbd> navigate · <kbd>↵</kbd> run · <kbd>←→</kbd> pages · <kbd>esc</kbd> close
+    </p>
+  </div>
+</div>
